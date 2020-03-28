@@ -25,6 +25,8 @@
 * **Success Response:**
   * **Channel:** game-updates [Room] <br />
     **Body:** `{ type: 'JOIN', pname: [string], position: [number] }`
+  * **Channel:** game-updates [PRIVATE] <br />
+    **Body:** `{ type: 'LIST', list: [ { pname: [string], position: [number] } ]`
 
 ## leave
 *  **Params**
