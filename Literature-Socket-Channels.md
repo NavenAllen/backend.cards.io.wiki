@@ -85,7 +85,7 @@
   * **Channel:** game-data [Room] <br />
     **Body:** `{ type: 'GAME', data: [Game] }`
 
-## Player-data
+## player-data
 * **Success Response:**
   * **Channel:** player-data [Private] <br />
     **Body:** `{ type: 'PLAYER', data: [Player] }`
