@@ -31,7 +31,7 @@ This section describes the common socket channels that all games use. These chan
   * **Channel:** game-updates [Room] <br />
     **Body:** `{ code: 200, type: 'JOIN', pname: [string], position: [number] }`
   * **Channel:** game-updates [PRIVATE] <br />
-    **Body:** `{ code: 200, type: 'LIST', data: [ { name: [string], position: [number] } ] }`
+    **Body:** `{ code: 200, type: 'LIST', pid: [string], data: [ { name: [string], position: [number] } ] }`
 
 ### leave
 *  **Params**
