@@ -5,7 +5,7 @@
 
 * **Success Response:**
   * **Channel:** game-updates [Private] <br />
-    **Body:** `{ type: 'CREATE', gcode: [string], pid: [string], pname: [string] }`
+    **Body:** `{ code: 200, type: 'CREATE', gcode: [string], pid: [string], pname: [string] }`
 
 ## probe
 *  **Params**
@@ -13,7 +13,7 @@
 
 * **Success Response:**
   * **Channel:** game-probe [Private] <br />
-    **Body:** `[ { pname: [string], position: [number] } ]`
+    **Body:** `{ code: 200, data: [ { name: [string], position: [number] } ] }`
 
 ## join
 *  **Params**
@@ -24,9 +24,9 @@
 
 * **Success Response:**
   * **Channel:** game-updates [Room] <br />
-    **Body:** `{ type: 'JOIN', pname: [string], position: [number] }`
+    **Body:** `{ code: 200, type: 'JOIN', pname: [string], position: [number] }`
   * **Channel:** game-updates [PRIVATE] <br />
-    **Body:** `{ type: 'LIST', list: [ { pname: [string], position: [number] } ]`
+    **Body:** `{ code: 200, type: 'LIST', data: [ { name: [string], position: [number] } ] }`
 
 ## leave
 *  **Params**
@@ -35,7 +35,7 @@
 
 * **Success Response:**
   * **Channel:** game-updates [Room] <br />
-    **Body:** `{ type: 'LEAVE', pname: [string], position: [number] }`
+    **Body:** `{ code: 200, type: 'LEAVE', pname: [string], position: [number] }`
 
 ## start
 *  **Params**
@@ -44,7 +44,7 @@
 
 * **Success Response:**
   * **Channel:** game-updates [Room] <br />
-    **Body:** `{ type: 'START' }`
+    **Body:** `{ code: 200, type: 'START' }`
 
 ## play-ask
 *  **Params**
@@ -55,7 +55,7 @@
 
 * **Success Response:**
   * **Channel:** play-ask [Private] <br />
-    **Body:** `{ type: 'ASK' }`
+    **Body:** `{ code: 200, type: 'ASK' }`
 
 ## play-transfer
 *  **Params**
@@ -65,7 +65,7 @@
 
 * **Success Response:**
   * **Channel:** play-transfer [Private] <br />
-    **Body:** `{ type: 'TRANSFER' }`
+    **Body:** `{ code: 200, type: 'TRANSFER' }`
 
 ## play-declare
 *  **Params**
@@ -75,7 +75,7 @@
 
 * **Success Response:**
   * **Channel:** play-declare [Private] <br />
-    **Body:** `{ type: 'DECLARE' }`
+    **Body:** `{ code: 200, type: 'DECLARE' }`
 
 ## destroy
 *  **Params**
