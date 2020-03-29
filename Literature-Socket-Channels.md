@@ -1,3 +1,51 @@
+## create
+*  **Params**
+   - **Player Name:** `name [string]` [Required]
+   - **Player ID:** `pid [string]` [Optional]
+
+* **Success Response:**
+  * **Channel:** game-updates [Private] <br />
+    **Body:** `{ code: 200, type: 'CREATE', gcode: [string], pid: [string], pname: [string] }`
+
+## probe
+*  **Params**
+   - **Game Code:** `code [string]` [Required]
+
+* **Success Response:**
+  * **Channel:** game-probe [Private] <br />
+    **Body:** `{ code: 200, data: [ { name: [string], position: [number] } ] }`
+
+## join
+*  **Params**
+   - **Game Code:** `code [string]` [Required]
+   - **Player Name:** `name [string]` [Required]
+   - **Player Position:** `position [number]` [Required]
+   - **Player ID:** `pid [string]` [Optional]
+
+* **Success Response:**
+  * **Channel:** game-updates [Room] <br />
+    **Body:** `{ code: 200, type: 'JOIN', pname: [string], position: [number] }`
+  * **Channel:** game-updates [PRIVATE] <br />
+    **Body:** `{ code: 200, type: 'LIST', data: [ { name: [string], position: [number] } ] }`
+
+## leave
+*  **Params**
+   - **Game Code:** `code [string]` [Required]
+   - **Player ID:** `pid [string]` [Required]
+
+* **Success Response:**
+  * **Channel:** game-updates [Room] <br />
+    **Body:** `{ code: 200, type: 'LEAVE', pname: [string], position: [number] }`
+
+## start
+*  **Params**
+   - **Game Code:** `code [string]` [Required]
+   - **Player ID:** `pid [string]` [Required]
+
+* **Success Response:**
+  * **Channel:** game-updates [Room] <br />
+    **Body:** `{ code: 200, type: 'START' }`
+
 ## play-ask
 *  **Params**
    - **Game Code:** `code [string]` [Required]
